@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flores para ti</title>
+    <link rel="stylesheet" href="styles/styles.css" />
+</head>
+<body>
+    <nav class="topheader" id="1234">
+        <a href="" class="logo">
+            <img height="60" width="200"src="images/logo256-scaled.jpg" alt="logo de floreria">
+        </a>
+
+        <ul class="Menu-Horizontal">
+            <li><a href="">Menú</a></li>
+            <li>
+                <a href="">Productos</a>
+                <ul class="Menu-Vertical">
+                    <li><a href="">Flores eternas</a></li>
+                    <li><a href="">Arreglos</a></li>
+                    <li><a href="pagina2.html">Ramos</a></li>
+                    <li><a href="">Otras opciones</a></li>
+                </ul>
+            </li>
+            <li><a href="">Pedidos</a></li>
+            <li><a href="#contactanos">Contáctanos</a></li>
+        </ul>
+    </nav>
+
+    <section class="seccion-creditos">
+        <div class="cont-gral-creditos">
+            <div class="cont-cred-texto">
+                <h2>Sección Menú</h2>
+                <p>
+                    En <strong>Flores para ti</strong> ofrecemos una amplia variedad de flores y arreglos para cada ocasión. 
+                    Nuestro menú incluye opciones como flores eternas, arreglos personalizados, ramos frescos y otras opciones 
+                    que sean perfectas para ti y para el alguien especial.
+                </p>
+
+                <p>
+                    Desde cumpleaños hasta aniversarios, nuestras flores son ideales para expresar tus sentimientos 
+                    y hacer que cada momento sea inolvidable.
+                </p>
+            </div>
+
+            <div class="cont-cred-img">
+                <img src="images/Arreglofloralde60Rosasendomo-Mixrosado.webp" alt="arreglo floral de Flores para ti">
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-productos">
+        <div class="cont-gral-productos">
+            <div class="cont-seg-texto">
+                <h2>Sección Productos</h2>
+                <p>
+                    Disfruta de nuestra amplia variedad de productos, desde flores eternas a arreglos 
+                    con una estetica unica. Nuestros ramos frescos son ideales para cualquier ocasión, y nuestras otras opciones te 
+                    sorprenderán con su belleza y originalidad. Explora nuestro catálogo y encuentra el arreglo perfecto para ti.
+                </p>
+
+                <button>Leer más...</button>
+            </div>
+
+            <div class="cont-seg-video">
+                <iframe 
+                width="560" 
+                height="315" 
+                src="https://www.youtube.com/embed/1vZ9dZHXZOU?si=ysZ05ccOUO8KDL0q" 
+                title="YouTube video player" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                referrerpolicy="strict-origin-when-cross-origin" 
+                allowfullscreen
+                ></iframe>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion-formulario" id="contactanos">
+        <div class="cont-gral-formulario">
+            <h2>Formulario de Reserva</h2>
+            <p>
+                Complete todos los campos para reservar su pedido o solicitar información.
+            </p>
+
+            <form class="formulario" id="contactForm">
+                <div class="campo">
+                    <label for="nombre">Nombres Completos</label>
+                    <input 
+                    type="text"
+                    id="nombre"
+                    placeholder="Ingrese su nombre"
+                    />
+                </div>
+
+                <div class="campo">
+                    <label for="pais">Pais:</label>
+                    <select id="pais" name="pais">
+                        <option value="">Seleciona</option>
+                        <option value="Perú">Perú</option>
+                        <option value="Chile">Chile</option>
+                        <option value="México">México</option>
+                        <option value="Argentina">Argentina</option>
+                    </select>
+                </div>
+
+                <div class="campo">
+                    <label>Preferencias:</label>
+                    <ul class="lista-checkbox">
+                        <li>
+                            <label><input type="checkbox" name="intereses" value="flores">Flores</label>
+                        </li>
+                        <li>
+                            <label><input type="checkbox" name="intereses" value="ramos">Ramos</label>
+                        </li>
+                        <li>
+                            <label><input type="checkbox" name="intereses" value="arreglos">Arreglos</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="campo">
+                    <label>Tipo de Reserva:</label>
+                    <ul class="lista-radio">
+                        <li>
+                            <label><input type="radio" name="reserva" value="individual">Individual</label>
+                        </li>
+                        <li>
+                            <label><input type="radio" name="reserva" value="grupal">Grupal</label>
+                        </li>
+                    </ul>
+                </div>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="seccion-footer">
+        <div class="cont-gral-footer">
+            <div class="footer-info">
+                <h3>Acerca de nosotros</h3>
+                <p>
+                    En <strong> Floreria Florrey</strong> celebramos el buen gusto por las flores de calidad, el arte y el detalle
+                    a la persona especial. Ubicados en Lima, ofrecemos un ambiente relajante y personas amables que le ayudaran con su elección.
+                </p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
